@@ -74,6 +74,10 @@ async def smb_share_enum_scan(targets: str) -> dict:
     )
     return result  # The scan result is a nested dictionary with scan details
 
-if __name__ == "__main__":
+def main():
+    """Main entry point for the Nmap MCP server."""
     # Run the MCP server over stdio (for use with `mcp dev` or other stdio clients)
     mcp.run(transport="stdio")
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,35 @@
+2026-01-28 04:57:35,749 - INFO - 🚀 启动MCP服务器: data/1891/.venv/bin/python data/1891/nmap-server.py
+2026-01-28 04:57:37,753 - INFO - ✅ MCP服务器启动成功
+2026-01-28 04:57:37,755 - INFO - 📤 发送请求: initialize
+2026-01-28 04:57:37,759 - INFO - 📥 收到响应: 1
+2026-01-28 04:57:37,759 - INFO - ✅ 初始化成功
+2026-01-28 04:57:37,759 - INFO - 📤 发送请求: tools/list
+2026-01-28 04:57:37,765 - INFO - 📥 收到响应: 2
+2026-01-28 04:57:37,765 - INFO - 🛠️  成功获取到 5 个工具:
+2026-01-28 04:57:37,765 - INFO -    1. ping_host
+2026-01-28 04:57:37,766 - INFO -       描述: Ping a host and return the raw output.
+2026-01-28 04:57:37,766 - INFO -       参数: ['ip']
+2026-01-28 04:57:37,766 - INFO - 
+2026-01-28 04:57:37,767 - INFO -    2. scan_network
+2026-01-28 04:57:37,767 - INFO -       描述: Scan a network/IP range for open ports (top 100 ports). If mulitple targets are provided and they are not in CIDR format, they should be space-separated.
+2026-01-28 04:57:37,767 - INFO -       参数: ['targets']
+2026-01-28 04:57:37,767 - INFO - 
+2026-01-28 04:57:37,767 - INFO -    3. all_scan_network
+2026-01-28 04:57:37,767 - INFO -       描述: Scan a network/IP range with -A flag to run all basic scripts. This is the most comprehensive scan. If mulitple targets are provided and they are not in CIDR format, they should be space-separated.
+2026-01-28 04:57:37,767 - INFO -       参数: ['targets']
+2026-01-28 04:57:37,767 - INFO - 
+2026-01-28 04:57:37,767 - INFO -    4. all_ports_scan_network
+2026-01-28 04:57:37,767 - INFO -       描述: Scan a network/IP range for all open ports. If mulitple targets are provided and they are not in CIDR format, they should be space-separated.
+2026-01-28 04:57:37,767 - INFO -       参数: ['targets']
+2026-01-28 04:57:37,767 - INFO - 
+2026-01-28 04:57:37,767 - INFO -    5. smb_share_enum_scan
+2026-01-28 04:57:37,767 - INFO -       描述: Scan a network/IP range and enumerate smb shares. If mulitple targets are provided and they are not in CIDR format, they should be space-separated.
+2026-01-28 04:57:37,767 - INFO -       参数: ['targets']
+2026-01-28 04:57:37,767 - INFO - 
+2026-01-28 04:57:37,767 - INFO - 🎉 所有测试通过！
+2026-01-28 04:57:37,773 - INFO - 🧹 服务器进程已清理
+
+🔄 开始测试...
+
+✅ 测试成功！MCP服务器可以正常调用list_tools
+[2026-01-28 04:57:40] [INFO] 本地测试成功！检测到5个工具: ping_host, scan_network, all_scan_network, all_ports_scan_network, smb_share_enum_scan
